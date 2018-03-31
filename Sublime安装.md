@@ -8,11 +8,13 @@
 
     4.然后把解压的目录 拖到插件目录
 
+    5.重启sublime  
+
 ---
 
 https://www.cnblogs.com/zhiyingzhou/p/5922420.html
 
-下面以安装emmet插件为例:
+## 下面以安装emmet插件为例:
 
 首先访问github：https://github.com/
 
